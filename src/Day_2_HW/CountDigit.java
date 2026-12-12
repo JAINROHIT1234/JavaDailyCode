@@ -1,3 +1,4 @@
+package Day_2_HW;
 import java.util.Scanner;
 class CountDigit{
 public static void main(String args[]){
@@ -13,9 +14,6 @@ count++;
 }
 
 System.out.println("Number of Digits = " + count);
-
-
-
 
 }
 

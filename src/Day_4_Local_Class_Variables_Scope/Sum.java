@@ -1,3 +1,4 @@
+package Day_4_Local_Class_Variables_Scope;
 class SumOfTwo {
 public static void main(String args[]){
 String fNo = args[0];

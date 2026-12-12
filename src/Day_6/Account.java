@@ -1,3 +1,4 @@
+package Day_6;
 class Account {
 int amount = 5000; // Instance variable
 static String bankName = "Central_Bank"; //Static variables

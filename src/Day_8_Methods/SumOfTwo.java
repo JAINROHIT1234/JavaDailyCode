@@ -1,3 +1,5 @@
+package Day_8_Methods;
+
 class SumOf {
 
 public static void main(String args[]){

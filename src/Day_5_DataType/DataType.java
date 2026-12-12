@@ -1,3 +1,4 @@
+package Day_5_DataType;
 class DataType{
     static byte pending;
 	static double delivered;

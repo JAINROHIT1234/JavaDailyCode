@@ -1,3 +1,5 @@
+package Day_6;
+
 class Flipkart{
 static String email;
 public static void main(String args[])

@@ -1,3 +1,4 @@
+package Day_6;
 class Payment{
 
 public static void main(String args[]){

@@ -1,4 +1,7 @@
-class FundTransfer{
+package Day_7_UserInput;
+
+public class FundTransfer{
+	
 public static void main(String args[]){
 System.out.println("Starting main()");
 
@@ -15,7 +18,7 @@ System.out.println("Ending main()");
 	 
     System.out.println("Entered doTransaction()");
 
-    System.out.println("Input Received " + amountToBeTxn + " " + senderAccNo + " " + recAccNO);
+    System.out.println("Input Received " + amountToBeTxn + " " + senAccNo + " " + recAccNO);
   
     System.out.println("Exit doTransaction()");
 	 

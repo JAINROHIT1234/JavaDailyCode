@@ -1,3 +1,5 @@
+package Day_7_UserInput;
+
 class Operators {
 
 public static void main(String args[]){
