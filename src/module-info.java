@@ -4,5 +4,5 @@
 /**
  * 
  */
-module OOPS_Concepts {
+module Interface {
 }
