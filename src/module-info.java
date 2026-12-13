@@ -4,5 +4,5 @@
 /**
  * 
  */
-module Interface {
+module ExceptionInJava {
 }
