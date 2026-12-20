@@ -1,0 +1,26 @@
+
+Method Parameters & Return Types
+
+
+Method Signature	                          Parameter(s) Taken	                    Return Type	          What It Returns & Why
+
+1.get(int index)	                            int (Position)	                    E (Element)	         //  Returns the actual object stored at that index.
+
+2.set(int index, E element)	           int (Position), E (Object reference)	            E (Element)	         // Returns the old element that was previously at that position before being overwritten.
+
+3.add(E element)                                    E (Object reference)	               boolean	         //  Always returns true (required by Java's Collection interface to confirm the list changed).
+
+4.add(int index, E element)	           int (Position), E (Object reference)                	void	          // Returns nothing. It just inserts the item and shifts the rest.
+
+5.remove(int index)	                               int (Position)	                      E (Element)	// Returns the deleted element so you can still use or inspect what you just removed.
+
+6.remove(Object o)	                          Object (Reference to find)	                 boolean	// Returns true if the object was found and removed, or false if it wasn't in the list.
+
+7.contains(Object o)	                            Object (Reference to find)	                 boolean	// Returns true if at least one matching element exists, otherwise false.
+
+
+8.indexOf(Object o)	                           Object (Reference to find)	                  int	        // Returns the index (0 or higher) of the first match, or -1 if the object is not found.
+
+9.size()	                                            None	                           int	        // Returns the total count of elements currently in the list.
+
+10.isEmpty()	                                            None	                          boolean	  // Returns true if size == 0, otherwise false.

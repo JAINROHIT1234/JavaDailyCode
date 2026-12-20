@@ -1,0 +1,170 @@
+Rule 1 :- If two object are meaningfully same , then there hashCode must be same ;
+Rule 2 :-  If two  object has same  hashCode() then those Object may or may not be equal.
+           -May Equal --> Both object are same 
+           -May not Equal --> has collison --> JVM return same hashCode for two different Object. 
+
+Practice roadmap: equals() and hashCode()
+Level 1 – Fundamentals
+Start here
+
+Understand equality based on one or more fields.
+
+Q1. Student Equality
+
+Create a Student class with:
+int rollNo;
+String name;
+
+
+Requirements:
+- Override equals() and hashCode().
+- Two students should be equal if their rollNo is the same.
+- Create three Student objects.
+- Compare them using equals().
+- Add them to a HashSet and print its size.
+Test data:
+Student s1 = new Student(101, "Rohit");
+Student s2 = new Student(102, "Aman");
+Student s3 = new Student(101, "Rahul");
+
+
+Expected:
+- s1.equals(s3) → true
+- HashSet size → 2
+
+Q2. Product Equality
+
+Create a Product class:
+int productId;
+String productName;
+double price;
+
+
+Requirements:
+- Two products are equal if both productId and productName are equal.
+- Price should not participate in equality.
+- Override both methods.
+- Store five products in a HashSet.
+- Display the final count.
+Test this carefully:
+Product p1 = new Product(101, "Laptop", 50000);
+Product p2 = new Product(101, "Laptop", 55000);
+
+
+Should these be considered equal?
+
+Q3. Book Management
+
+Create a Book class:
+String isbn;
+String title;
+String author;
+
+
+Requirements:
+- Two books are equal if their ISBN is the same.
+- Override equals() and hashCode().
+- Add duplicate books to a HashSet.
+- Display only unique books.
+Interview concept: Why is ISBN a better equality key than title?
+
+Level 2 – Intermediate
+Multiple concepts
+Q4. Employee Management
+
+Create:
+class Employee {
+    int id;
+    String name;
+    String department;
+}
+
+
+Requirements:
+- Employees are equal if their IDs are equal.
+- Override both methods.
+- Add employees with the same ID but different names and departments.
+- Verify whether HashSet prevents duplicates.
+Q5. Shopping Cart
+
+Create:
+class CartItem {
+    int productId;
+    String productName;
+    int quantity;
+}
+
+
+Requirements:
+- Two CartItems are equal if their productId is equal.
+- Add duplicate products to a HashSet.
+- Verify whether changing quantity affects equality.
+
+Q6. Hash Collision Experiment
+Create a class:
+class Employee {
+    int id;
+    String name;
+}
+
+
+Requirements:
+- Override hashCode() so every Employee returns 100.
+- Override equals() using employee ID.
+- Add three employees with different IDs.
+- Add one employee with an existing ID.
+- Print HashSet size.
+Expected result: 3.
+
+Interview concept: Can two unequal objects have the same hashCode? Demonstrate it practically.
+
+Level 3 – Interview Challenge
+Advanced
+Q7. Department and Employee
+
+Create two classes:
+class Department {
+    int deptId;
+    String deptName;
+}
+
+class Employee {
+    int empId;
+    String name;
+    Department department;
+}
+
+
+Requirements:
+- Employees are equal based on empId.
+- Override both methods.
+- Add employees belonging to different departments but having the same ID.
+- Understand why equality based on empId alone might be appropriate.
+
+Q8. HashMap as a Real-World Application
+
+Create a Student class with:
+int rollNo;
+String name;
+
+
+Use:
+HashMap<Student, String> studentResults;
+
+
+Requirements:
+- Override equals() and hashCode().
+- Store student objects as keys.
+- Insert two Student objects with the same roll number.
+- Observe what happens when you retrieve a value using another equivalent Student object.
+- Understand why HashMap also needs these methods.
+Q9. Mutable Object Problem
+
+Create an Employee class whose hashCode() and equals() depend on empId.
+
+Requirements:
+1. Add an Employee to HashSet.
+2. Change its empId after insertion.
+3. Try contains() and remove() using that object.
+4. Observe the result.
+5. Explain why changing fields used in hashing while an object is stored in HashSet is dangerous.

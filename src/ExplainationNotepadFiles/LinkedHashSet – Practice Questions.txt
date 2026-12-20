@@ -1,0 +1,136 @@
+LinkedHashSet – Practice Questions
+Level 1 – Basic
+Beginner
+
+Q1. Remove Duplicates
+
+Ek LinkedHashSet<Integer> banao aur usmein ye elements add karo:
+
+10, 20, 30, 10, 40, 20, 50
+
+Requirements:
+- Duplicate elements automatically remove hone chahiye.
+- Final collection print karo.
+- Collection ka size print karo.
+
+Q2. Check Element Availability
+
+Ek LinkedHashSet mein 5 names store karo.
+
+Requirements:
+- Check karo ki "Rohit" present hai ya nahi.
+- "Amit" ko remove karo.
+- Updated Set print karo.
+- Check karo ki Set empty hai ya nahi.
+
+Q3. Maintain Insertion Order
+
+Ye elements insert karo:
+
+50, 10, 90, 20, 70, 10, 50
+
+Requirements:
+- Set ko iterate using enhanced for loop.
+- Observe karo ki insertion order kaise maintain ho raha hai.
+- Duplicate insert karne ke baad order change hota hai ya nahi, verify karo.
+
+Level 2 – Intermediate
+Logic Building
+
+Q4. Find Common Elements
+
+Do LinkedHashSets banao:
+Set1 = [10, 20, 30, 40, 50]
+Set2 = [30, 40, 50, 60, 70]
+
+
+Requirements:
+- Dono Sets ke common elements find karo.
+- retainAll() method use karke bhi try karo.
+- Original Sets ko preserve karna hai.
+
+Q5. Remove Elements Using Iterator
+
+Ek LinkedHashSet mein numbers add karo:
+
+10, 15, 20, 25, 30, 35, 40
+
+Requirements:
+- Iterator use karke even numbers remove karo.
+- Remaining elements print karo.
+- Samjho ki iterator ke remove() aur Set ke remove() mein kya difference hai.
+
+Q6. Frequency Without Duplicates
+
+Ek integer array diya hai:
+int[] arr = {10, 20, 10, 30, 20, 40, 10};
+
+
+Requirements:
+- LinkedHashSet use karke unique elements find karo.
+- Har unique element ki frequency calculate karo.
+- Output insertion order mein hona chahiye.
+Expected output:
+10 -> 3 times
+20 -> 2 times
+30 -> 1 time
+40 -> 1 time
+
+
+
+Level 3 – Real-world & Conceptual
+Advanced
+
+Q7. Employee and Department
+
+Do classes banao:
+class Department {
+    int deptId;
+    String deptName;
+}
+
+class Employee {
+    int empId;
+    String name;
+    Department department;
+}
+
+
+Requirements:
+- Employee objects ko LinkedHashSet mein store karo.
+- Employees ki equality empId ke basis par honi chahiye.
+- equals() aur hashCode() override karo.
+- Same employee ID ke do objects add karke observe karo.
+Q8. Unique Visitors Tracking
+
+Ek website par visitors ke IDs receive ho rahe hain:
+int[] visitors = {
+    101, 105, 102, 101, 108, 105, 110
+};
+
+
+Requirements:
+- Unique visitors maintain karo.
+- First-time visit ka order preserve karo.
+- Total unique visitors count karo.
+- Check karo ki visitor 108 pehle visit kar chuka hai ya nahi.
+Q9. Understand Internal Behaviour
+
+Predict the output:
+LinkedHashSet<Integer> set = new LinkedHashSet<>();
+
+set.add(10);
+set.add(20);
+set.add(30);
+set.remove(20);
+set.add(40);
+set.add(10);
+set.add(20);
+
+System.out.println(set);
+
+
+Questions:
+- Final output kya hoga?
+- 20 dobara add hone par uski position kya hogi?
+- Kya removed element ka old position restore hota hai?

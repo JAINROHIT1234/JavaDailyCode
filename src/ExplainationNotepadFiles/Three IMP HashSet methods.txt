@@ -1,0 +1,130 @@
+HashSet methods 
+1.addAll()
+2.retainAll()
+3.removeAll()
+
+
+Sabse pehle ek baat yaad rakho:
+
+In teeno methods ko call karte waqt jis Set ke saath method call karoge, wahi Set modify hoga.
+
+Maan lo hamare paas do Sets hain:
+Set<Integer> A = new HashSet<>(
+    Arrays.asList(10, 20, 30, 40)
+);
+
+Set<Integer> B = new HashSet<>(
+    Arrays.asList(30, 40, 50, 60)
+);
+
+
+Starting condition
+Set A
+10, 20
+30, 40
+
+Set B
+30, 40
+50, 60
+
+
+30, 40
+Dono Sets mein common hain.
+
+
+1. addAll() – Sabhi elements ko add karna
+Iska simple meaning hai: B ke saare elements A mein add kar do.
+A.addAll(B);
+
+
+Ab A kya banega?
+Before
+- A = 10, 20, 30, 40
+- B = 30, 40, 50, 60
+  
+  After A.addAll(B)
+  10
+  20
+  30
+  40
+  50
+  60
+  
+  30 aur 40 pehle se the, isliye duplicate add nahi hue. Lekin remove bhi nahi hue.
+
+Yaani addAll() ka kaam hai combine karna.
+
+Real-life example: Do classrooms ke students ko ek combined group mein lana.
+
+
+2. retainAll() – Sirf common elements ko retain karna
+Ab isko dhyan se samjho.
+
+retain ka meaning hota hai bachakar rakhna.
+A.retainAll(B);
+
+
+Iska meaning:
+
+A mein check karo ki kaun-kaun se elements B mein bhi present hain.
+- 10 → B mein nahi hai → remove.
+- 20 → B mein nahi hai → remove.
+- 30 → B mein hai → retain.
+- 40 → B mein hai → retain.
+Before
+
+A = 10, 20, 30, 40
+
+After A.retainAll(B)
+30
+40
+
+A mein sirf common elements bachenge.
+
+Real-life example: Tum aur tumhare friend ke paas alag-alag movie lists hain. Tumhe sirf woh movies chahiye jo tum dono ne dekhi hain.
+
+Yahan retainAll() use karoge.
+
+
+3. removeAll() – Doosre Set ke matching elements remove karna
+Ab sabse important method!
+
+remove ka meaning hota hai hata dena.
+A.removeAll(B);
+
+
+Iska meaning:
+
+A mein check karo ki kaun se elements B mein bhi present hain. Agar present hain, toh unhe A se remove kar do.
+- 10 → B mein nahi hai → A mein rahega.
+- 20 → B mein nahi hai → A mein rahega.
+- 30 → B mein hai → remove.
+- 40 → B mein hai → remove.
+Before
+
+A = 10, 20, 30, 40
+
+After A.removeAll(B)
+10
+20
+
+Common elements 30 aur 40 remove ho gaye.
+
+Real-life example: Tumhare paas 4 books hain aur tumhare friend ke paas 4 books hain. Tumhe apni list se woh books hatani hain jo tumhare friend ke paas already hain.
+
+Yahan removeAll() use karoge.
+
+4. retainAll() aur removeAll() mein actual difference
+Yahi sabse important comparison hai:
+Method	A mein kya bachega?
+A.retainAll(B)	Sirf common elements
+A.removeAll(B)	Sirf non-common elements
+
+Ek trick:
+- retainAll() = Common ko rakho, baaki hatao.
+- removeAll() = Common ko hatao, baaki rakho.
+Dono methods ek doosre ke opposite jaisa kaam karte hain.
+
+Q.Interview Question
+What is hashing and how its works and what does equals() and hashCode() methods in hashing?
+

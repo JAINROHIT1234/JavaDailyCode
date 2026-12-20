@@ -1,0 +1,3 @@
+Starting of Map 
+until what we learnt in set the , set internally uses Map interface it  means whatever the element we add in the set are stored as a key of map and in the place of value some dummy kind of value is stored.
+Now,here we learned Map so it is the stored data as a key-->value pair and key stored only unique value and values might be able to stored duplicate value also.

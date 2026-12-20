@@ -1,0 +1,183 @@
+TreeSet question 
+
+TreeSet – Real-world practice questions
+Level 1: Basic custom object implementation
+Q1. Employee Management System
+Easy
+
+
+
+
+
+
+
+
+
+businesstoday.in
+
+
+Ek company apne employees ko Employee ID ke ascending order mein maintain karna chahti hai.
+
+Create an Employee class with:
+- int empId
+- String name
+- double salary
+Requirements:
+1. Implement Comparable<Employee>.
+2. Sort employees based on empId.
+3. Add at least 6 employees into TreeSet.
+4. Add two employees having the same ID but different names.
+5. Print all employees.
+6. Display the total number of unique employees.
+Learning objective: Understand how TreeSet handles duplicate custom objects.
+
+Q2. Student Ranking System
+Easy
+
+
+
+
+
+
+
+
+
+medium.com
+
+
+A college wants to maintain students according to their percentage in ascending order.
+
+Create a Student class:
+- int rollNo
+- String name
+- double percentage
+Requirements:
+1. Implement Comparable<Student>.
+2. Sort students based on percentage.
+3. Add 5 students with different percentages.
+4. Try adding two students with the same percentage.
+5. Observe whether both students are stored.
+6. Print the sorted student list.
+Think about: What happens if two students have exactly the same percentage? Does TreeSet consider them duplicates?
+
+Level 2: Real-world application logic
+Q3. Hospital Patient Priority System
+Medium
+
+
+
+
+
+
+
+
+
+iatrox.com
+
+
+A hospital wants to maintain patient records according to their emergency priority.
+
+Create a Patient class:
+- int patientId
+- String name
+- int priority
+Priority rules:
+- 1 = Critical
+- 2 = Serious
+- 3 = Normal
+Requirements:
+1. Implement Comparable<Patient>.
+2. Critical patients should appear first.
+3. Add at least 6 patients.
+4. Add patients with the same priority but different IDs.
+5. Print the patients in priority order.
+Hint: Smaller priority number means higher priority.
+
+Learning objective: Sorting based on business rules rather than simply IDs.
+
+Q4. E-commerce Product Catalog
+Medium
+
+
+
+
+
+
+
+
+
+ko-fi.com
+
+
+An e-commerce website wants to display products according to their prices.
+
+Create a Product class:
+- int productId
+- String productName
+- double price
+Requirements:
+1. Implement Comparable<Product>.
+2. Sort products by price in ascending order.
+3. Add 7 products.
+4. Add two products with the same price but different product IDs.
+5. Display all products.
+6. Display the cheapest and most expensive product using first() and last().
+Think about: Should two products with the same price be considered duplicates?
+
+Level 3: Slightly challenging
+Q5. Railway Train Schedule
+Challenge
+
+
+
+
+
+
+
+
+
+team-bhp.com
+
+
+A railway system wants to maintain trains according to their departure time.
+
+Create a Train class:
+- int trainNo
+- String trainName
+- int departureTime (store time in HHMM format, e.g. 930 means 9:30 AM)
+Requirements:
+1. Implement Comparable<Train>.
+2. Sort trains according to departure time.
+3. Add at least 6 trains.
+4. Display the earliest and latest departing trains.
+5. Try adding two trains with the same departure time but different train numbers.
+Learning objective: Understand how comparison logic represents real-world ordering.
+
+Q6. Online Exam Leaderboard
+Challenge
+
+
+
+
+
+
+
+
+
+linkedin.com
+
+
+An online examination platform wants to maintain candidates according to their scores.
+
+Create a Candidate class:
+- int candidateId
+- String name
+- int score
+Business rules:
+1. Higher score should come first.
+2. If two candidates have the same score, smaller candidate ID should come first.
+3. Implement Comparable<Candidate>.
+4. Add at least 7 candidates.
+5. Display the leaderboard.
+6. Ensure candidates with equal scores but different IDs are not removed.
+Learning objective: Implement multiple sorting conditions inside a single compareTo() method.

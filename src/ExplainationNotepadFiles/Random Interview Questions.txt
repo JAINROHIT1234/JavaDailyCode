@@ -1,0 +1,25 @@
+Random Interview Questions
+
+1.What is  the purpose of forEach loop ?
+
+
+2.Can you write or iterate collection using Iterator ??
+Show them 
+
+3.What is Difference between iterator and ListIterator ??
+
+Iterator Only moves in forward direction but List Iterator Moves in Both Direction and Only we can implement on List.
+
+
+4.What is difference between ArrayList which we make using new keyword or using function Arrays.asList().
+
+
+5.//Have you got unsupportedOperation Exception when we try to change list or How to make your List Unmodifiable 
+
+Use Collections.unmodifiable method of Collections utility class so no one can able to change or replace the element of your list.
+
+Try to answer question which is scenario based , answer is same but try to confuse you and stick with basics.
+
+6.Have you oet UnsupportedOperationException  in project or program ?//It means the operation you are trying to do is not support in this list.
+
+Yes, when i try to add()/remove()/set() or we can say try to change the List which is Under unmodifiedList() method , in that case i got this Exception.

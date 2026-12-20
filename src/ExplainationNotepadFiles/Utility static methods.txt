@@ -1,0 +1,24 @@
+Utility static methods 
+We have seen 
+1.Arrays.asList(): Return object of Arraylist(Raw List)
+2.Collections.unmodifiableList() : (Make List unmodifiable means no one able to add/remove/set in the list)
+3.Collections.sort() : Sort the List
+We can only able to pass Object or Collection like List or Set .
+4.Collections.synchronizedMap(stock) :- Used to make Object(Map) synchronized 
+
+Synchonized means One Thread can access that Object at a time mtlb koi ek object ko ek time pe sirf ek hi thread access kar sakti hai .
+
+If we not Synchoronized then two or more thread are able to change same object at a time , and this condition is called race condition and chances of data corruption is increased and user
+got wrong data while reading and the person who write the data is also got wrong data.
+So the idea is this , we someone read the write so do not allowed for write or update , similarly when someone is updating or writing on the object so do not allow to other thread to read that data.
+
+And that process is called Synchonization , we make that object or Map synchronized so no two thread can able to work simultaneously , if one is working on that object ,then other thread need to wait until that object is not released by first one.
+
+For Synchronizing , we use Collections.synchrozinedMap() , which do not allow thread while one thread is being updated or readed.
+
+Even you have 20K product inside the map object , all went on hold until that thread is not being processed. 
+
+Actually , its solved the race condition , but the thing is that it's lock the entire Object ,Assume we have 20k customer 10k customer reading , while updating or writing all the 10k customer need to be on hold, that is the problem arise here.
+
+
+

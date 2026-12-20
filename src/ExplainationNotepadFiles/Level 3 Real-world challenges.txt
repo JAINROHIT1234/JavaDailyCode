@@ -1,0 +1,34 @@
+Level 3: Real-world challenges
+Q7. Music Playlist Application
+
+Imagine you're developing a music playlist.
+
+Initially:
+Song A, Song B, Song C
+
+
+Implement the following operations:
+1. Add a song at the beginning.
+2. Add a song at the end.
+3. Remove the currently playing first song.
+4. Display the next song.
+5. Display the previous song (if available).
+6. Display the complete playlist.
+Hint: Use addFirst(), addLast(), removeFirst(), getFirst(), and getLast() where appropriate. You'll need to maintain a current song position for previous/next navigation.
+
+Q8. Browser History Management
+
+Imagine you're building a simple browser history system.
+
+Initially, your history is empty.
+
+Perform these operations:
+1. Visit Google.
+2. Visit YouTube.
+3. Visit GitHub.
+4. Visit LinkedIn.
+5. Display all visited websites.
+6. Remove the most recently visited website.
+7. Display the updated history.
+8. Check whether GitHub exists in the history.
+Hint: add(), getLast(), removeLast(), contains()
